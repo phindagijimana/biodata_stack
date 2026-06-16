@@ -1,7 +1,8 @@
 """Synthea FHIR bundles → simplified OMOP-shaped Parquet, with DAG, manifest, idempotency.
 
 Usage:
-    python examples/02_synthea_to_omop.py --input fixtures/synthea-tiny --output outputs/synthea-tiny
+    python examples/02_synthea_to_omop.py \\
+        --input fixtures/synthea-tiny --output outputs/synthea-tiny
 """
 
 from __future__ import annotations
@@ -14,10 +15,9 @@ from pathlib import Path
 
 from biodata_handbook.dag import Task, run_dag
 from biodata_handbook.fhir import walk_bundles
-from biodata_handbook.manifest import compute_file_sha256, emit_manifest, is_fresh
+from biodata_handbook.manifest import emit_manifest, is_fresh
 from biodata_handbook.omop import aggregate_bundles
 from biodata_handbook.qc import expect_columns, expect_no_phi_keys, expect_unique
-
 
 logging.basicConfig(
     level=logging.INFO,

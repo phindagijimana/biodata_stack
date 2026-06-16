@@ -14,7 +14,6 @@ from typing import Any
 
 from biodata_handbook.fhir import coding_tuple, extract_resource_type, patient_reference
 
-
 _GENDER_TO_CONCEPT = {
     "female": 8532,
     "male": 8507,

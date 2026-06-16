@@ -8,7 +8,7 @@ from __future__ import annotations
 import sys
 from collections import Counter
 
-from biodata_handbook.fhir import walk_bundles, extract_resource_type
+from biodata_handbook.fhir import extract_resource_type, walk_bundles
 
 
 def main(directory: str) -> int:

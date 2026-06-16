@@ -19,7 +19,6 @@ from biodata_handbook.manifest import compute_file_sha256, emit_manifest, is_fre
 from biodata_handbook.omop import aggregate_bundles, fhir_to_omop_condition, fhir_to_omop_person
 from biodata_handbook.qc import expect_columns, expect_no_phi_keys, expect_unique
 
-
 FIXTURE_DIR = Path(__file__).resolve().parents[1] / "fixtures" / "synthea-tiny"
 
 
