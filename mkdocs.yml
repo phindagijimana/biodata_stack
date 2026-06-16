@@ -1,0 +1,215 @@
+site_name: BioDataStack
+site_description: BioDataStack — the open biomedical data engineering handbook. Modalities, standards, data engineering, privacy, AI/ML, and the landmark work that shaped the field.
+site_url: https://phindagijimana.github.io/biodata_stack/
+repo_url: https://github.com/phindagijimana/biodata_stack
+repo_name: phindagijimana/biodata_stack
+edit_uri: edit/main/docs/
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.tabs.sticky
+    - navigation.sections
+    - navigation.indexes
+    - navigation.path
+    - navigation.top
+    - navigation.footer
+    - search.suggest
+    - search.highlight
+    - search.share
+    - content.code.copy
+    - content.code.annotate
+    - content.action.edit
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: teal
+      accent: deep orange
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/github
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - def_list
+  - footnotes
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+      line_spans: __span
+      pygments_lang_class: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+  - pymdownx.arithmatex:
+      generic: true
+
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+
+nav:
+  - Home: index.md
+  - Getting started:
+      - getting-started/index.md
+      - 1. Installing your environment: getting-started/install.md
+      - 2. Your first FHIR / OMOP dataset: getting-started/first-dataset.md
+      - 3. Your first pipeline: getting-started/first-pipeline.md
+      - 4. Your first cohort figure: getting-started/first-figure.md
+  - Reading paths: paths/index.md
+  - Fundamentals:
+      - fundamentals/index.md
+      - The biomedical data landscape: fundamentals/landscape.md
+      - Identifiers & linkage: fundamentals/identifiers.md
+      - Units, encodings & dates: fundamentals/units.md
+      - Controlled terminologies: fundamentals/terminologies.md
+      - Computational & math foundations:
+          - fundamentals/foundations/index.md
+          - Python: fundamentals/foundations/python.md
+          - Bash & CLI: fundamentals/foundations/bash.md
+          - SQL: fundamentals/foundations/sql.md
+          - Statistics: fundamentals/foundations/statistics.md
+          - Probability: fundamentals/foundations/probability.md
+          - Linear algebra: fundamentals/foundations/linear-algebra.md
+          - Biology primer: fundamentals/foundations/biology.md
+          - Epidemiology primer: fundamentals/foundations/epidemiology.md
+          - Clinical workflow primer: fundamentals/foundations/clinical-workflow.md
+  - Modalities:
+      - modalities/index.md
+      - Imaging (DICOM, NIfTI, BIDS): modalities/imaging.md
+      - Genomics (FASTQ → VCF): modalities/genomics.md
+      - Multi-omics & single-cell: modalities/omics.md
+      - EHR & claims: modalities/ehr.md
+      - Wearables & digital health: modalities/wearables.md
+      - Digital pathology (WSI): modalities/pathology.md
+      - Clinical trials (CDISC / SDTM / ADaM): modalities/trials.md
+  - Standards & interoperability:
+      - standards/index.md
+      - HL7v2 messaging: standards/hl7v2.md
+      - FHIR (R4 / R5): standards/fhir.md
+      - OMOP-CDM & OHDSI: standards/omop.md
+      - DICOM: standards/dicom.md
+      - BIDS: standards/bids.md
+      - GA4GH (Phenopackets, htsget, DRS): standards/ga4gh.md
+      - LOINC, SNOMED CT, RxNorm: standards/loinc-snomed-rxnorm.md
+  - Data engineering:
+      - data-engineering/index.md
+      - Foundations: data-engineering/foundations.md
+      - The DAG mental model: data-engineering/dag.md
+      - The five pillars: data-engineering/five-pillars.md
+      - EHR cohort case study: data-engineering/cohort-case-study.md
+      - Concepts in depth: data-engineering/concepts.md
+      - Tooling landscape: data-engineering/tooling.md
+      - Reliability & operations: data-engineering/reliability.md
+      - Performance & scale: data-engineering/performance.md
+      - Testing pipelines: data-engineering/testing.md
+      - CI/CD: data-engineering/cicd.md
+      - HPC → cloud: data-engineering/hpc-to-cloud.md
+      - Portfolio roadmap: data-engineering/portfolio-roadmap.md
+      - Exercises: data-engineering/exercises.md
+      - Advanced:
+          - data-engineering/advanced/index.md
+          - Data modeling: data-engineering/advanced/data-modeling.md
+          - Lakehouse internals: data-engineering/advanced/lakehouse.md
+          - SQL beyond SELECT: data-engineering/advanced/sql.md
+          - Distributed systems: data-engineering/advanced/distributed-systems.md
+          - Spark: data-engineering/advanced/spark.md
+          - Streaming: data-engineering/advanced/streaming.md
+          - dbt: data-engineering/advanced/dbt.md
+          - Data contracts: data-engineering/advanced/data-contracts.md
+          - Security & governance: data-engineering/advanced/security.md
+          - Infrastructure as code: data-engineering/advanced/iac.md
+          - FinOps: data-engineering/advanced/finops.md
+          - Performance deep-dive: data-engineering/advanced/performance.md
+          - Concurrency: data-engineering/advanced/concurrency.md
+          - Data quality: data-engineering/advanced/data-quality.md
+          - Catalogs & lineage: data-engineering/advanced/catalogs.md
+          - Real-time analytics: data-engineering/advanced/real-time.md
+          - Ingestion patterns: data-engineering/advanced/ingestion.md
+          - Event-driven architectures: data-engineering/advanced/event-driven.md
+          - MLOps overlap: data-engineering/advanced/mlops.md
+          - Disaster recovery: data-engineering/advanced/disaster-recovery.md
+          - Incident management: data-engineering/advanced/incident-management.md
+          - Versioning everything: data-engineering/advanced/versioning.md
+          - Networking essentials: data-engineering/advanced/networking.md
+          - Org-level DE: data-engineering/advanced/org.md
+          - Interview prep: data-engineering/advanced/interviewing.md
+  - Privacy, security, regulatory:
+      - privacy/index.md
+      - HIPAA: privacy/hipaa.md
+      - GDPR & cross-border transfer: privacy/gdpr.md
+      - De-identification techniques: privacy/deidentification.md
+      - Safe Harbor vs Expert Determination: privacy/safe-harbor-expert-determination.md
+      - Data Use Agreements: privacy/duas.md
+      - IRB & ethics review: privacy/irb-ethics.md
+      - Secure enclaves & TREs: privacy/enclaves-tres.md
+      - Audit logging: privacy/audit-logging.md
+      - Breach response: privacy/breach-response.md
+  - AI / ML:
+      - ai/index.md
+      - Tabular EHR models: ai/tabular-ehr.md
+      - Imaging models: ai/imaging.md
+      - Genomics models: ai/genomics.md
+      - Foundation & language models: ai/foundation-models.md
+      - Evaluation pitfalls: ai/evaluation.md
+  - Computing:
+      - computing/index.md
+      - Python scientific stack: computing/python-stack.md
+      - Containers (Docker, Apptainer): computing/containers.md
+      - HPC and Slurm: computing/hpc-slurm.md
+      - Cloud (AWS, GCP, Azure): computing/cloud.md
+      - GPUs and accelerators: computing/gpus.md
+      - Trusted research environments: computing/tres.md
+      - Dependency management: computing/dependencies.md
+      - Reproducibility checklist: computing/reproducibility.md
+  - Landmark work:
+      - landmark/index.md
+      - Foundational papers: landmark/papers.md
+      - Reference datasets: landmark/datasets.md
+      - Major pipelines: landmark/pipelines.md
+      - Benchmarks & challenges: landmark/benchmarks.md
+  - Tutorials:
+      - tutorials/index.md
+      - MIMIC-IV cohort extraction: tutorials/mimic-cohort.md
+      - Synthea FHIR → OMOP pipeline: tutorials/synthea-pipeline.md
+      - GWAS in miniature: tutorials/gwas-mini.md
+      - Wearable feature engineering: tutorials/wearable-features.md
+      - Capstone — raw EHR to figure: tutorials/capstone.md
+  - Tools: tools/index.md
+  - Glossary: glossary.md
+  - Further reading: further-reading.md
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/phindagijimana/biodata_stack
+  generator: false

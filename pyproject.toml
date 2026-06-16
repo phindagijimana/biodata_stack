@@ -1,0 +1,65 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "biodata-handbook"
+version = "0.1.0"
+description = "BioDataStack — open biomedical data engineering handbook and companion utilities."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [{ name = "Phind Agijimana" }]
+keywords = [
+  "biomedical", "data-engineering", "fhir", "omop", "ehr", "genomics",
+  "imaging", "clinical-research", "informatics",
+]
+classifiers = [
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3 :: Only",
+  "Intended Audience :: Healthcare Industry",
+  "Intended Audience :: Science/Research",
+  "Topic :: Scientific/Engineering :: Bio-Informatics",
+  "Topic :: Scientific/Engineering :: Medical Science Apps.",
+]
+dependencies = [
+  "pandas>=2.0",
+  "pyarrow>=14",
+  "pydantic>=2.0",
+  "typer>=0.9",
+  "rich>=13.0",
+]
+
+[project.optional-dependencies]
+docs = [
+  "mkdocs>=1.6",
+  "mkdocs-material>=9.5",
+  "pymdown-extensions>=10",
+  "mkdocs-glightbox",
+]
+dev = [
+  "pytest>=8",
+  "pytest-cov",
+  "ruff>=0.5",
+  "mypy>=1.10",
+]
+
+[project.urls]
+Homepage = "https://phindagijimana.github.io/biodata_stack/"
+Source = "https://github.com/phindagijimana/biodata_stack"
+Issues = "https://github.com/phindagijimana/biodata_stack/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "PL"]
+ignore = ["PLR0913"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"

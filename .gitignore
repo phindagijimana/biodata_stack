@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.eggs/
+build/
+dist/
+.venv/
+venv/
+env/
+
+# Test / lint caches
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# MkDocs build output
+site/
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Local data and outputs
+data/
+outputs/
+*.nii
+*.nii.gz
+*.dcm
+*.fastq
+*.fastq.gz
+*.bam
+*.cram
+*.vcf
+*.vcf.gz
+*.parquet
+
+# Secrets
+.env
+*.pem
+*.key
+
+# Jupyter
+*.ipynb_meta
