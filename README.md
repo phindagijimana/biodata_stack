@@ -6,6 +6,8 @@
 
 [![Site](https://img.shields.io/badge/site-BioStack-0f9d8f?logo=readthedocs&logoColor=white)](https://phindagijimana.github.io/biodata_stack/)
 [![GitHub](https://img.shields.io/badge/github-phindagijimana%2Fbiodata__stack-181717?logo=github)](https://github.com/phindagijimana/biodata_stack)
+[![LinkedIn](https://img.shields.io/badge/linkedin-Philbert%20Ndagijimana-0a66c2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/philbert-ndagijimana-319570188/)
+[![Email](https://img.shields.io/badge/email-phindagiji%40gmail.com-d14836?logo=gmail&logoColor=white)](mailto:phindagiji@gmail.com)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
@@ -79,6 +81,18 @@ once GitHub Pages is enabled (see `.github/workflows/docs.yml`).
 Early. Content is being written chapter-by-chapter. The data-engineering and
 standards sections are the most complete; modalities and AI/ML are growing
 over time. Contributions and corrections are welcome — open an issue or a PR.
+
+## Contact
+
+Maintainer: **Philbert Ndagijimana**
+
+- 💼 LinkedIn: <https://www.linkedin.com/in/philbert-ndagijimana-319570188/>
+- 📧 Email: [phindagiji@gmail.com](mailto:phindagiji@gmail.com)
+
+For handbook content questions, prefer
+[opening an issue](https://github.com/phindagijimana/biodata_stack/issues)
+so the discussion stays public and others can benefit. Use email / LinkedIn
+for collaboration or private inquiries.
 
 ## License
 

@@ -108,6 +108,18 @@ See [CONTRIBUTING.md](https://github.com/phindagijimana/biodata_stack/blob/main/
 Short version: cite primary sources, prefer worked examples to prose, one
 chapter per PR.
 
+## Contact
+
+Maintainer: **Philbert Ndagijimana**
+
+- LinkedIn — [philbert-ndagijimana](https://www.linkedin.com/in/philbert-ndagijimana-319570188/)
+- Email — [phindagiji@gmail.com](mailto:phindagiji@gmail.com)
+
+For handbook content questions, prefer
+[opening an issue](https://github.com/phindagijimana/biodata_stack/issues)
+so the discussion stays public. Use email / LinkedIn for collaboration or
+private inquiries.
+
 ## License
 
 [MIT](https://github.com/phindagijimana/biodata_stack/blob/main/LICENSE).
