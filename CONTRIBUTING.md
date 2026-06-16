@@ -1,4 +1,4 @@
-# Contributing to BioDataStack
+# Contributing to BioStack
 
 Thanks for considering a contribution. This handbook lives or dies by the
 quality of its citations and worked examples — corrections to either are very
@@ -51,6 +51,6 @@ A page is "ready" when:
 
 If a topic is purely about neuroimaging, it probably belongs in
 [NeuroStack](https://github.com/phindagijimana/neuro_stack), not here.
-BioDataStack covers material that applies across biomedical modalities or
+BioStack covers material that applies across biomedical modalities or
 to non-imaging modalities specifically. When in doubt, open an issue and
 we'll figure out which repo it belongs in.

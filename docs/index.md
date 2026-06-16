@@ -1,8 +1,8 @@
-# BioDataStack
+# BioStack
 
 > *The open biomedical data engineering handbook.*
 
-BioDataStack is a reference for people who write code that moves and shapes
+BioStack is a reference for people who write code that moves and shapes
 biomedical data — EHR extracts, FHIR streams, genomic VCFs, imaging cohorts,
 wearable telemetry, clinical-trial submissions — and who need to do that work
 well enough to be trusted with real patients' records and real research
@@ -10,7 +10,7 @@ deadlines.
 
 It is the breadth project. The depth project for neuroimaging is
 [NeuroStack](https://github.com/phindagijimana/neuro_stack); where the two
-overlap, BioDataStack treats the topic generically and links to NeuroStack's
+overlap, BioStack treats the topic generically and links to NeuroStack's
 worked example.
 
 ## Who this is for

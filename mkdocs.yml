@@ -1,5 +1,5 @@
-site_name: BioDataStack
-site_description: BioDataStack — the open biomedical data engineering handbook. Modalities, standards, data engineering, privacy, AI/ML, and the landmark work that shaped the field.
+site_name: BioStack
+site_description: BioStack — the open biomedical data engineering handbook. Modalities, standards, data engineering, privacy, AI/ML, and the landmark work that shaped the field.
 site_url: https://phindagijimana.github.io/biodata_stack/
 repo_url: https://github.com/phindagijimana/biodata_stack
 repo_name: phindagijimana/biodata_stack

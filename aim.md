@@ -5,7 +5,7 @@
 
 ## What we're aiming for
 
-**BioDataStack** (the rendered handbook; repo slug `biodata_stack`) exists to
+**BioStack** (the rendered handbook; repo slug `biodata_stack`) exists to
 take **someone who is brand new to biomedical data** all the way to **senior
 Research engineer / Data engineer / AI engineer in biomedicine at a PhD
 level**.
@@ -58,18 +58,18 @@ So this document lives in the repo root, visible to maintainers and
 contributors via the GitHub file tree, but is not part of the MkDocs build
 (`mkdocs.yml` only ingests `docs/`).
 
-## How BioDataStack and NeuroStack divide work
+## How BioStack and NeuroStack divide work
 
 - **NeuroStack** is the depth project for neuroimaging — DWI, fMRI,
   segmentation, registration, BIDS, EEG/MEG.
-- **BioDataStack** is the breadth project for biomedical data engineering —
+- **BioStack** is the breadth project for biomedical data engineering —
   EHR, FHIR, OMOP, genomics, omics, wearables, pathology, trials, plus the
   generic data-engineering layer that applies across all of them.
 
 Where they overlap (DAGs, idempotency, testing, observability,
-reproducibility) BioDataStack treats the topic generically and links to
+reproducibility) BioStack treats the topic generically and links to
 NeuroStack's neuroimaging worked example. The neuroimaging modality chapter
-in BioDataStack is a short pointer — the full depth lives in NeuroStack.
+in BioStack is a short pointer — the full depth lives in NeuroStack.
 
 ## How we measure ourselves against the aim
 

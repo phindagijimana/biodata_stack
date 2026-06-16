@@ -1,13 +1,17 @@
-# BioDataStack
+# BioStack
 
 > *The open biomedical data engineering handbook.*
 
+### 🌐 Read it online → **[https://phindagijimana.github.io/biodata_stack/](https://phindagijimana.github.io/biodata_stack/)**
+
+[![Site](https://img.shields.io/badge/site-BioStack-0f9d8f?logo=readthedocs&logoColor=white)](https://phindagijimana.github.io/biodata_stack/)
+[![GitHub](https://img.shields.io/badge/github-phindagijimana%2Fbiodata__stack-181717?logo=github)](https://github.com/phindagijimana/biodata_stack)
 [![License: MIT](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
 [![Python](https://img.shields.io/badge/python-3.10%2B-blue.svg)](pyproject.toml)
 
 ---
 
-**BioDataStack** is an open reference for engineering biomedical data — imaging,
+**BioStack** is an open reference for engineering biomedical data — imaging,
 genomics and multi-omics, electronic health records, claims, wearables, digital
 pathology, and clinical-trial data — written for people getting started in
 biomedical research, biostatistics, clinical informatics, computational
@@ -67,7 +71,7 @@ python examples/01_walk_fhir.py fixtures/synthea-tiny
 ## Reading the handbook online
 
 Visit the rendered site at
-**`https://phindagijimana.github.io/biodata_stack/`**
+**[https://phindagijimana.github.io/biodata_stack/](https://phindagijimana.github.io/biodata_stack/)**
 once GitHub Pages is enabled (see `.github/workflows/docs.yml`).
 
 ## Status
